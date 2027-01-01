@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@auth/core": "^0.41.3",
-    "@convex-dev/auth": "^0.0.95",
+    "@convex-dev/auth": "^0.0.101",
     "convex": "^1.46.0",
     "jose": "^6.2.12",
     "lucide-react": "^1.47.0",
